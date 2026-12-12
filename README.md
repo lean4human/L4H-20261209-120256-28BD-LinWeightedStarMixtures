@@ -9,7 +9,7 @@ For a fixed leaf count and palette, let the observation map send each probabilit
 
 ## Source or original work
 
-Fangyuan Lin, “What Random Subtree Lengths Reveal About Trees,” arXiv:2612.02091v1, 1 December 2026. The first question in item Four of Section Six, subsection One, on page twenty-seven asks which classes of trees have identifiable mixtures. Section One, subsection One, and the opening of Section Five describe the observation and the mixing experiment. The fixed Trureturing dossier “Identifiability of weighted-star mixtures” records the two finite-palette weighted-star questions and points to issue 38751.
+Fangyuan Lin, “What Random Subtree Lengths Reveal About Trees,” arXiv:2612.02091v1, 1 December 2026. The first question in item Four of Section Six, subsection One, on page twenty-seven asks which classes of trees have identifiable mixtures. Section One, subsection One, and the opening of Section Five describe the observation and the mixing experiment. The fixed Trureturing dossier “Identifiability of weighted-star mixtures” records the two finite-palette weighted-star questions in its Problem section, lines seventeen and nineteen, and points to issue 38751.
 
 ## Definitions and assumptions
 
@@ -21,11 +21,11 @@ Draw a star type according to a probability distribution on these multisets. Con
 
 Authors: Fangyuan Lin
 
-Location: Fangyuan Lin, arXiv:2612.02091v1, §6.1(4), p. 27, for the tree-class question. TrureTuring issue #38751 for the exact weighted-star specialization.
+Location: Fangyuan Lin, arXiv:2612.02091v1, Section Six, subsection One, item Four, page twenty-seven, for the general tree-class question. The fixed Trureturing dossier records the two weighted-star questions in its Problem section, lines seventeen and nineteen, and points to issue 38751.
 
-Lin introduced the mixture question in §6.1(4). Theorem 5.7(b) gives a tripod collision, and Remark C.2 gives a parity-based mixture construction. The fixed TrureTuring dossier attributes the general sufficient palette bound and the exact arithmetic-progression cutoff to its repository work.
+Fangyuan Lin posed the general mixture question, gave an example of two distinct three-leaf tree mixtures with the same law, and extended a parity construction. The fixed Trureturing Blueprint records the proofs of the uniform sufficient bound and the exact arithmetic-progression cutoff for weighted-star mixtures. The authorship of the two questions attributed to issue 38751 remains unverified.
 
-Previous manuscript commit: `029080b2e3c13b8d75ae09c09a3c00f4095f4c6b`
+Previous manuscript commit: `c8c48a353d63ff1bf41d8e8976c5b1e7792a2f3b`
 
 ## 中文题面
 
@@ -34,9 +34,15 @@ Previous manuscript commit: `029080b2e3c13b8d75ae09c09a3c00f4095f4c6b`
 1. 对所有整数 $n\ge 3$ 和 $m\ge 1$，只要 $m\le 2n-2$，任意由 $m$ 个严格递增的正枝长组成的集合都使该映射为单射。
 2. 对所有整数 $n\ge 3$ 和 $m\ge 1$ 以及所有实数 $b,d>0$，若可用枝长为 $a_i=b+di$ $(0\le i<m)$，则该映射为单射当且仅当 $m\le 2n-2$。
 
+## 中文假设
+
+已知可用的悬挂边长度为实数 $0<a_0<\cdots<a_{m-1}$。每棵树都是有 $n$ 片叶子的星形树。它的保边长同构类由 $n$ 条悬挂边的长度多重集确定，各条边的长度可以重复。
+
+按这些多重集上的概率分布抽取一种星形树。在给定树类型的条件下，将互不相同的叶顶点按均匀随机顺序记为 $Y_1,\ldots,Y_n$。对每个 $2\le k\le n$，$W_k$ 为连接 $Y_1,\ldots,Y_k$ 的最小子树的总长度。这个子树由这 $k$ 片叶子的悬挂边组成，所以 $W_k$ 等于这些边长之和。联合分布包含从 $W_2$ 到 $W_n$ 的全部坐标。
+
 ## 中文来源说明
 
-Fangyuan Lin，《What Random Subtree Lengths Reveal About Trees》，arXiv:2612.02091v1，2026 年 12 月 1 日。第六节第一小节第四项在第 27 页首先询问哪些树类的混合分布可辨识。第一节第一小节和第五节开篇描述观测和混合实验。Trureturing 固定档案《加权星形树混合分布的可辨识性》记载了有限枝长集合上的两条加权星形树问句，并指向议题 38751。
+Fangyuan Lin，《What Random Subtree Lengths Reveal About Trees》，arXiv:2612.02091v1，2026 年 12 月 1 日。第六节第一小节第四项在第 27 页首先询问哪些树类的混合分布可辨识。第一节第一小节和第五节开篇描述观测和混合实验。Trureturing 固定档案《加权星形树混合分布的可辨识性》在问题一节第十七行和第十九行记载有限枝长集合上的两条加权星形树问句，并指向议题 38751。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
