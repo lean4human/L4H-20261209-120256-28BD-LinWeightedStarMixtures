@@ -28,11 +28,11 @@
         "authors": [
           "Fangyuan Lin"
         ],
-        "locator": "Fangyuan Lin, arXiv:2612.02091v1, §6.1(4), p. 27, for the tree-class question. TrureTuring issue #38751 for the exact weighted-star specialization.",
+        "locator": "Fangyuan Lin, arXiv:2612.02091v1, Section Six, subsection One, item Four, page twenty-seven, for the general tree-class question. The fixed Trureturing dossier records the two weighted-star questions in its Problem section, lines seventeen and nineteen, and points to issue 38751.",
         "path": "README.md",
-        "prior_credit": "Lin introduced the mixture question in §6.1(4). Theorem 5.7(b) gives a tripod collision, and Remark C.2 gives a parity-based mixture construction. The fixed TrureTuring dossier attributes the general sufficient palette bound and the exact arithmetic-progression cutoff to its repository work.",
-        "revision": "c8c48a353d63ff1bf41d8e8976c5b1e7792a2f3b",
-        "sha256": "a297aa9e8353280274f1d89cd380030755b681911cd510229d9ab1c8da9f1d51"
+        "prior_credit": "Fangyuan Lin posed the general mixture question, gave an example of two distinct three-leaf tree mixtures with the same law, and extended a parity construction. The fixed Trureturing Blueprint records the proofs of the uniform sufficient bound and the exact arithmetic-progression cutoff for weighted-star mixtures. The authorship of the two questions attributed to issue 38751 remains unverified.",
+        "revision": "70bfcd69c35eba1a57dd9d18d0fbed34cb005123",
+        "sha256": "ee08a341ee159903421117493985bead2fc1ab1c95949f779dedd3fe9d5dc190"
       },
       "state": "preparing",
       "target_digest": "e7020f9dff14ccc9627a593a7455d7ae14df3c07e62314bd42fde23518c38f87"
