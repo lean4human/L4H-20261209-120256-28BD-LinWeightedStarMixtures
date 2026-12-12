@@ -31,8 +31,8 @@
         "locator": "Fangyuan Lin, arXiv:2612.02091v1, §6.1(4), p. 27, for the tree-class question. TrureTuring issue #38751 for the exact weighted-star specialization.",
         "path": "README.md",
         "prior_credit": "Lin introduced the mixture question in §6.1(4). Theorem 5.7(b) gives a tripod collision, and Remark C.2 gives a parity-based mixture construction. The fixed TrureTuring dossier attributes the general sufficient palette bound and the exact arithmetic-progression cutoff to its repository work.",
-        "revision": "029080b2e3c13b8d75ae09c09a3c00f4095f4c6b",
-        "sha256": "554f479eac5daebf777d528f4a0603b2bcb753dc5e97bb1a39f45c897b67ebe9"
+        "revision": "c8c48a353d63ff1bf41d8e8976c5b1e7792a2f3b",
+        "sha256": "a297aa9e8353280274f1d89cd380030755b681911cd510229d9ab1c8da9f1d51"
       },
       "state": "preparing",
       "target_digest": "e7020f9dff14ccc9627a593a7455d7ae14df3c07e62314bd42fde23518c38f87"
